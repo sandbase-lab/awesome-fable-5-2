@@ -2,14 +2,13 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 63 条 Claude Fable 5.2 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Fable 5.2 一键 **复刻**。第一次写 Fable 5.2 提示词？先看 [提示词写法](prompt-guide.md)。
+共 60 条 Claude Fable 5.2 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Fable 5.2 一键 **复刻**。第一次写 Fable 5.2 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
 - [3D 场景](#3d-scene) (19)
-- [动效](#motion-graphics) (13)
+- [动效](#motion-graphics) (11)
 - [游戏](#game) (6)
-- [产品界面](#ui-demo) (1)
 - [文字动效](#kinetic-type) (1)
 - [讲解](#explainer) (13)
 - [发布片](#launch-film) (1)
@@ -298,30 +297,6 @@ I will try to fix those and post the comparison.
 What else would you improve?
 ```
 
-### Blender生成的古村落3D场景
-
-[@0xKenny1st](https://x.com/0xKenny1st/status/2125338221378773417) · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2125338221378773417/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2125338221378773417?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
-
-```text
-I can't believe Fable 5.2 opened Blender and built this by itself.
-
-I asked for an ancient village hidden in a forest. It didn't generate a video. It wrote a Blender script, scattered thousands of trees with geometry nodes, laid out the village in a ring, filled the plots with water and rendered the shot in Cycles.
-
-2,880 frames, 4K, one continuous aerial take.
-
-What's in the scene:
-
-A forest so dense it looks shot from a drone.
-A round clearing with a ring of huts around the center.
-Dozens of flooded plots reflecting the sky.
-A river winding through the trees at the top of the frame.
-Tiny figures moving between the huts, with smoke rising from the fires.
-
-How it was made: 1 prompt, 5 follow-ups, 4 hours of Blender rendering.
-
-Claude does not just make videos now. It builds whole worlds.
-```
-
 ### 基于2D图纸生成的3D全景漫游
 
 [@simplifyinAI](https://x.com/simplifyinAI/status/2126288354820182046) · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2126288354820182046/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2126288354820182046?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
@@ -334,6 +309,23 @@ It can turn 2D blueprints into full 3D walkthroughs you can tour in your browser
 A finished walkthrough can sell for $5K to $10K per plan.
 
 Here’s the process behind it, with the prompts for each step 👇
+```
+
+### 键盘大楼节拍同步Three.js动画
+
+[@Ror_Fly](https://x.com/Ror_Fly/status/2127522120012103868) · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2127522120012103868/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127522120012103868?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
+
+```text
+"Make a building out of a keyboard...and beat sync it"
+
+Had ZERO expectations for this idea. 
+
+(Prompts + Process in thread 👇)
+
+> Figma: Initial scene design
+> Fable 5.2: Threejs scene + animation + beat sync.
+> Midjourney: Keyframe gen
+> Seedance 2.5: Animation
 ```
 
 <a id="motion-graphics"></a>
@@ -358,16 +350,6 @@ Fable 5.2 on high reasoning made this when tasked to "Create an animated video o
 I asked Fable 5.2 to "make me the most beautiful video you can". 
 
 The Internet is about to become a million new realities.
-```
-
-### Fable单次生成的动态图形视频
-
-[@moritzkremb](https://x.com/moritzkremb/status/2119936176714875126) · 1:04 · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2119936176714875126/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2119936176714875126?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
-
-```text
-Fable 5.2 one shot
-
-Prompt: "Make the most incredible, impressive motion graphic video"
 ```
 
 ### 动态动态图形作品集展示
@@ -400,68 +382,6 @@ wtf.. i made this with Fable 5.2 and Seedance 2.5
 nobody's teaching the actual workflow behind these.. so here it is
 
 full breakdown + every prompt below 👇
-```
-
-### 将图片转换为交互式动态像素艺术
-
-[@aimikoda](https://x.com/aimikoda/status/2121667594289565871) · 0:10 · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2121667594289565871/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2121667594289565871?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
-
-```text
-Turn any image into living, animated pixel art!
-
-This prompt analyzes your image, brings the scene to life with natural motion and builds an interactive HTML page with adjustable effects and video export.
-
-Claude Fable 5.2 Prompt:
-Convert the attached image into highly detailed, animated pixel art. Build a single interactive HTML page.
-
-PIXEL ART
-- Maximum 512px grid, preserving the original aspect ratio.
-- ~100 colors sampled from the source image.
-- Crisp hard-edged pixels, no blur, anti-aliasing or gradients.
-- Preserve composition, subjects, perspective, lighting and atmosphere. Do not add or remove elements.
-
-ANIMATION
-- Seamless 12 FPS loop with rich, layered motion.
-- Analyze the image and automatically identify what should move.
-- Animate characters, animals, objects, environments, lighting and atmospheric details only when relevant.
-- Use natural motion, secondary animation, independent timing and environmental interactions.
-- Make the scene feel genuinely alive, not like a static image with generic particles.
-- Preserve anatomy, object consistency, depth and original framing.
-- Avoid unnecessary movement and repetitive effects.
-
-INTERACTIVE HTML
-- Pixel-perfect Canvas 2D animation.
-- Pause/Play button.
-- Three adaptive sliders: Motion Intensity, Environmental Motion and Ambient Effects.
-- Controls update the animation in real time.
-
-VIDEO EXPORT
-- Duration selector: 5, 10, 30, 60 seconds.
-- Download Video button with recording countdown.
-- MP4 if supported, otherwise WebM.
-- 12 FPS, 2x resolution (up to 1024px), original aspect ratio.
-- Nearest-neighbor scaling, no pixel smoothing.
-- Record only the animation, not the interface.
-
-Use HTML, CSS and JavaScript. Make everything functional in a single self-contained page. Prioritize meaningful, scene-specific animation, visual fidelity and seamless looping.
-```
-
-### 释放火球法术的像素风蜥蜴人法师
-
-[@zer0point_eth](https://x.com/zer0point_eth/status/2121941080010592499) · 0:04 · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2121941080010592499/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2121941080010592499?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
-
-```text
-A dev tested how Claude models handle pixel art animation, and the leap to Fable 5.2 is actually insane
-
-Previous models struggled to modify both the character and the spell type simultaneously
- 
-Fable 5.2 finally nails it, swapping the blue wizard for a green lizard man while completely rewriting the spell into an animated fireball
-
-Here is the exact prompt used for the test:
-
-"Create a gif just like this, a pixel art wizard casting a spell, but make it a fireball spell. Get as close as possible to this style but change the wizard to be a green lizard man with green skin and red clothes"
-
-The real breakthrough here isn't just generating art. It's giving an LLM a reference animation and commanding it to rewrite the character, outfit, and particle physics in one go
 ```
 
 ### 使用 Fable 与 Seedance 生成的视频
@@ -514,6 +434,16 @@ workflow + prompts below 👇
 Fable 5.2 and Seedance 2.5 just made a Venom anime...
 
 made in Fish Creative. workflow + prompts below 👇
+```
+
+### 《少年骇客》Ben 10 动画短片
+
+[@abxxai](https://x.com/abxxai/status/2127047450670383126) · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2127047450670383126/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127047450670383126?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
+
+```text
+Fable 5.2 and Seedance 2.5 just nailed BEN 10
+
+workflow + prompts below 👇
 ```
 
 <a id="game"></a>
@@ -653,28 +583,6 @@ setup around a short prompt. here's the workflow:
 - step 12: earshot skill + a sound library + ai music for the audio 
 
 never let an agent grade its own work. one thread scored its effects 8/10. a blind judge gave the same pictures a 3
-```
-
-<a id="ui-demo"></a>
-
-## 产品界面
-
-### 从零重建推特界面与信息流
-
-[@leopardracer](https://x.com/leopardracer/status/2121977285221720283) · 0:24 · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2121977285221720283/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2121977285221720283?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
-
-```text
-ah sh*t claude fable 5.2 just rebuilt twitter from scratch in 15 seconds and started scrolling the feed
-
-i opened claude code, typed "rebuild https://t.co/BUieT37Sy2" and went to make tea. by the time it was ready the timeline was already on my screen
-
-the loading animation, the sidebar, the tabs, the trending section, every post card. it put the whole interface together piece by piece and then started scrolling like nothing happened
-
-this is the same model that ran 1,000 agents to formalize fermat's last theorem in 30 hours. a social network is apparently what it does when the task is easy
-
-the recording is 24 seconds. 15 of those are the build, the rest is me watching it scroll
-
-the exact prompt is in the reply ↓
 ```
 
 <a id="kinetic-type"></a>
@@ -1011,28 +919,6 @@ Key factual claim
 Imp…
 ```
 
-### 利用系统提示词处理复杂编程任务
-
-[@monokern](https://x.com/monokern/status/2121583598998262156) · 0:20 · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2121583598998262156/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2121583598998262156?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
-
-```text
-ANTHROPIC JUST DROPPED THE SYSTEM PROMPT BEHIND CLAUDE FABLE 5.2
-
-I gave it to Opus 5.5 and got what feels like f**king Fable 5.2
-
-here's how it handles a long coding task
-
-→ hands independent chunks of work to subagents  
-→ tries another route when a tool fails halfway through  
-→ checks that the result works before calling it done  
-
-switch to Opus 5.5, attach `FABLE-5.2.md` from the archive and give it a hard task with a result you can actually check.
-
-then run the same task in a fresh Opus 5.5 chat without the prompt and compare what each run delivers.
-
-prompt archive below ↓
-```
-
 ### 复刻AI网红视频的工作流
 
 [@simonecanciello](https://x.com/simonecanciello/status/2122063438222663798) · 0:10 · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2122063438222663798/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2122063438222663798?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
@@ -1196,6 +1082,16 @@ the AI never touches the money. the code does, with 3 rules:
 the one with the ideas never gets to sign the trade. real funds work the same way.
 
 the whole setup is on one page, and the prompt to build it is below. save it before your bot touches real money.
+```
+
+### 探讨如果P等于NP意味着什么
+
+[@imjustnewatai](https://x.com/imjustnewatai/status/2126818230882763124) · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2126818230882763124/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2126818230882763124?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
+
+```text
+I asked fable 5.2 what would it mean if p=np?
+
+Here’s the video.
 ```
 
 <a id="launch-film"></a>
