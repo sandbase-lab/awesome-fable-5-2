@@ -2,12 +2,12 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-60 Claude Fable 5.2 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Fable 5.2 on SandBase Lab. New to prompting Fable 5.2? Start with the [prompt guide](prompt-guide.md).
+61 Claude Fable 5.2 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Fable 5.2 on SandBase Lab. New to prompting Fable 5.2? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
 - [3D scenes](#3d-scene) (19)
-- [Motion graphics](#motion-graphics) (11)
+- [Motion graphics](#motion-graphics) (12)
 - [Games](#game) (6)
 - [Kinetic type](#kinetic-type) (1)
 - [Explainers](#explainer) (13)
@@ -446,6 +446,24 @@ Fable 5.2 and Seedance 2.5 just nailed BEN 10
 workflow + prompts below 👇
 ```
 
+### Multi-tool animated video workflow demonstration
+
+[@Ror_Fly](https://x.com/Ror_Fly/status/2127213299549032524) · [Watch](https://www.sandbase.ai/lab/media/x/fable-5-2/2127213299549032524/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127213299549032524?utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
+
+```text
+It's weird to one-shot this stuff now. 
+
+Crazy whats possible w. the right references.
+
+(Full prompt in thread 👇)
+
+> Figma: Scene build
+> Midjourney: Base Setting + Character imgs
+> FABLE 5.2: Storyboard + Animatics 
+> Seedance 2.5: Video
+> Tesseract: SoundFX
+```
+
 <a id="game"></a>
 
 ## Games
@@ -624,22 +642,6 @@ Suno Style: J-pop idol rock, polished modern anime production with crisp, vibran
 The history of writing by Claude Fable 5.2.
 
 Full prompt and files below. one prompt.
-```
-
-### What if the Moon disappeared motion graphic
-
-[@AhmedMadkhli](https://x.com/AhmedMadkhli/status/2119949792314859692) · 0:30 · [Watch](https://www.sandbase.ai/lab/media/x/fable-5-2/2119949792314859692/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2119949792314859692?utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
-
-```text
-جربت نموذج Claude الجديد Fable 5.2 🌑
-عطيته فكرة وحدة: «ماذا لو اختفى القمر؟»
-وخلال دقائق طلّع لي موشن جرافيك 30 ثانية: ▪️ الرسم كله بالكود ▪️ النصوص العربية متحركة ▪️ الموسيقى والمؤثرات مكتوبة بالكود بعد
-بدون برامج مونتاج وبدون مولّد صور.
-وش «ماذا لو» الجاية؟ 👇
-
-Tried Claude's new Fable 5.2. Gave it one idea: "What if the Moon disappeared?" Minutes later I had a 30s motion graphic: visuals, animated Arabic type, and the soundtrack, all written in code. No editor, no image generator.
-أرفق الفيديو مع التغريدة، لأن أول ثانيتين فيه (اختفاء القمر) هي اللي توقف التمرير.
-@claudeai
 ```
 
 ### Animated history of computer graphics
@@ -1092,6 +1094,20 @@ the whole setup is on one page, and the prompt to build it is below. save it bef
 I asked fable 5.2 what would it mean if p=np?
 
 Here’s the video.
+```
+
+### How a pixel metroidvania game was made
+
+[@xikhar](https://x.com/xikhar/status/2127886539103609325) · [Watch](https://www.sandbase.ai/lab/media/x/fable-5-2/2127886539103609325/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127886539103609325?utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
+
+```text
+How It's Made: Pixel Metroidvania
+
+I break down my prompt, and the entire technical workflow for this game. 
+
+I used Fable 5.2 and fal MCP. Full prompt linked below.
+
+This entire video is made using AI too. Enjoy!
 ```
 
 <a id="launch-film"></a>

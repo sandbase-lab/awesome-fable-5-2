@@ -2,12 +2,12 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 60 条 Claude Fable 5.2 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Fable 5.2 一键 **复刻**。第一次写 Fable 5.2 提示词？先看 [提示词写法](prompt-guide.md)。
+共 61 条 Claude Fable 5.2 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Fable 5.2 一键 **复刻**。第一次写 Fable 5.2 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
 - [3D 场景](#3d-scene) (19)
-- [动效](#motion-graphics) (11)
+- [动效](#motion-graphics) (12)
 - [游戏](#game) (6)
 - [文字动效](#kinetic-type) (1)
 - [讲解](#explainer) (13)
@@ -446,6 +446,24 @@ Fable 5.2 and Seedance 2.5 just nailed BEN 10
 workflow + prompts below 👇
 ```
 
+### 多AI工具协同动画制作工作流
+
+[@Ror_Fly](https://x.com/Ror_Fly/status/2127213299549032524) · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2127213299549032524/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127213299549032524?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
+
+```text
+It's weird to one-shot this stuff now. 
+
+Crazy whats possible w. the right references.
+
+(Full prompt in thread 👇)
+
+> Figma: Scene build
+> Midjourney: Base Setting + Character imgs
+> FABLE 5.2: Storyboard + Animatics 
+> Seedance 2.5: Video
+> Tesseract: SoundFX
+```
+
 <a id="game"></a>
 
 ## 游戏
@@ -624,22 +642,6 @@ Suno Style: J-pop idol rock, polished modern anime production with crisp, vibran
 The history of writing by Claude Fable 5.2.
 
 Full prompt and files below. one prompt.
-```
-
-### 如果月亮消失了科普动效视频
-
-[@AhmedMadkhli](https://x.com/AhmedMadkhli/status/2119949792314859692) · 0:30 · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2119949792314859692/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2119949792314859692?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
-
-```text
-جربت نموذج Claude الجديد Fable 5.2 🌑
-عطيته فكرة وحدة: «ماذا لو اختفى القمر؟»
-وخلال دقائق طلّع لي موشن جرافيك 30 ثانية: ▪️ الرسم كله بالكود ▪️ النصوص العربية متحركة ▪️ الموسيقى والمؤثرات مكتوبة بالكود بعد
-بدون برامج مونتاج وبدون مولّد صور.
-وش «ماذا لو» الجاية؟ 👇
-
-Tried Claude's new Fable 5.2. Gave it one idea: "What if the Moon disappeared?" Minutes later I had a 30s motion graphic: visuals, animated Arabic type, and the soundtrack, all written in code. No editor, no image generator.
-أرفق الفيديو مع التغريدة، لأن أول ثانيتين فيه (اختفاء القمر) هي اللي توقف التمرير.
-@claudeai
 ```
 
 ### 计算机图形学发展历史动画
@@ -1092,6 +1094,20 @@ the whole setup is on one page, and the prompt to build it is below. save it bef
 I asked fable 5.2 what would it mean if p=np?
 
 Here’s the video.
+```
+
+### 像素类银河恶魔城游戏的制作过程
+
+[@xikhar](https://x.com/xikhar/status/2127886539103609325) · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2127886539103609325/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127886539103609325?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
+
+```text
+How It's Made: Pixel Metroidvania
+
+I break down my prompt, and the entire technical workflow for this game. 
+
+I used Fable 5.2 and fal MCP. Full prompt linked below.
+
+This entire video is made using AI too. Enjoy!
 ```
 
 <a id="launch-film"></a>

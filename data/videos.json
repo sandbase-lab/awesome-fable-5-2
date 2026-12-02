@@ -271,24 +271,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2119885430627913784"
  },
  {
-  "id": "2119886560992854431",
-  "title": "Autumn travel ad for Fushimi Inari shrine",
-  "title_zh": "秋季伏见稻荷大社旅游宣传短片",
-  "category": "3d-scene",
-  "author": {
-   "handle": "petergyang",
-   "name": "Peter Yang"
-  },
-  "postUrl": "https://x.com/petergyang/status/2119886560992854431",
-  "createdAt": "2026-11-09T20:15:16.000Z",
-  "durationMs": 20000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2119886560992854431/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2119886560992854431/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2119886560992854431"
- },
- {
   "id": "2119889741600424363",
   "title": "Simulation of the moon ten feet from Earth",
   "title_zh": "月球距离地球仅十英尺的模拟短片",
@@ -540,24 +522,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2119902204320780676/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2119902204320780676"
- },
- {
-  "id": "2119902302001635455",
-  "title": "Code-generated motion animation",
-  "title_zh": "由代码生成的动态图形动画",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "eluchocha",
-   "name": "elucho"
-  },
-  "postUrl": "https://x.com/eluchocha/status/2119902302001635455",
-  "createdAt": "2026-11-09T21:17:49.000Z",
-  "durationMs": 37546,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2119902302001635455/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2119902302001635455/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2119902302001635455"
  },
  {
   "id": "2119905651359142132",
@@ -1088,25 +1052,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2119946891106394518"
  },
  {
-  "id": "2119949792314859692",
-  "title": "What if the Moon disappeared motion graphic",
-  "title_zh": "如果月亮消失了科普动效视频",
-  "category": "explainer",
-  "author": {
-   "handle": "AhmedMadkhli",
-   "name": "🇸🇦🇸🇦AHMED MADKHALI"
-  },
-  "postUrl": "https://x.com/AhmedMadkhli/status/2119949792314859692",
-  "createdAt": "2026-11-10T00:26:31.000Z",
-  "durationMs": 30000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2119949792314859692/video.mp4",
-  "promptShared": true,
-  "promptText": "جربت نموذج Claude الجديد Fable 5.2 🌑\nعطيته فكرة وحدة: «ماذا لو اختفى القمر؟»\nوخلال دقائق طلّع لي موشن جرافيك 30 ثانية: ▪️ الرسم كله بالكود ▪️ النصوص العربية متحركة ▪️ الموسيقى والمؤثرات مكتوبة بالكود بعد\nبدون برامج مونتاج وبدون مولّد صور.\nوش «ماذا لو» الجاية؟ 👇\n\nTried Claude's new Fable 5.2. Gave it one idea: \"What if the Moon disappeared?\" Minutes later I had a 30s motion graphic: visuals, animated Arabic type, and the soundtrack, all written in code. No editor, no image generator.\nأرفق الفيديو مع التغريدة، لأن أول ثانيتين فيه (اختفاء القمر) هي اللي توقف التمرير.\n@claudeai",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2119949792314859692/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2119949792314859692"
- },
- {
   "id": "2119953913160093817",
   "title": "One-shot generation demonstration with Fable 5.2",
   "title_zh": "Fable 5.2 单次提示词生成展示",
@@ -1342,24 +1287,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2119991792053387264"
  },
  {
-  "id": "2119995965776200047",
-  "title": "Interactive light switch with cat and puppy",
-  "title_zh": "包含小猫和小狗的互动灯开关",
-  "category": "3d-scene",
-  "author": {
-   "handle": "justkarangupta",
-   "name": "Karan Gupta"
-  },
-  "postUrl": "https://x.com/justkarangupta/status/2119995965776200047",
-  "createdAt": "2026-11-10T03:30:00.000Z",
-  "durationMs": 14966,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2119995965776200047/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2119995965776200047/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2119995965776200047"
- },
- {
   "id": "2119998815856218494",
   "title": "Video message addressing video editors",
   "title_zh": "面向剪辑师制作的视频信息",
@@ -1373,7 +1300,7 @@
   "durationMs": 43600,
   "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2119998815856218494/video.mp4",
   "promptShared": false,
-  "featured": 7,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2119998815856218494/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2119998815856218494"
  },
@@ -1940,24 +1867,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120177103584858570"
  },
  {
-  "id": "2120188343870964113",
-  "title": "Restoration visualization of a ruin in Tuscany",
-  "title_zh": "托斯卡纳废墟修复视觉效果视频",
-  "category": "3d-scene",
-  "author": {
-   "handle": "TimurNegru",
-   "name": "Tim"
-  },
-  "postUrl": "https://x.com/TimurNegru/status/2120188343870964113",
-  "createdAt": "2026-11-10T16:14:27.000Z",
-  "durationMs": 33600,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120188343870964113/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120188343870964113/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120188343870964113"
- },
- {
   "id": "2120192761542615271",
   "title": "A game created with Fable 5.2",
   "title_zh": "使用 Fable 5.2 生成的完整游戏",
@@ -2206,7 +2115,7 @@
   "durationMs": 116099,
   "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120253236309569696/video.mp4",
   "promptShared": false,
-  "featured": null,
+  "featured": 6,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120253236309569696/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120253236309569696"
  },
@@ -2261,7 +2170,7 @@
   "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120260208245043663/video.mp4",
   "promptShared": true,
   "promptText": "I asked Fable 5.2 to animate the history of computer graphics. \n\nI can't wait to see what next year looks like.",
-  "featured": 4,
+  "featured": 3,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120260208245043663/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120260208245043663"
  },
@@ -2937,24 +2846,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120824741003182236"
  },
  {
-  "id": "2120843546177774073",
-  "title": "AI generated video created from a prompt",
-  "title_zh": "通过简单提示词生成的AI视频",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "kepochnik",
-   "name": "kepo"
-  },
-  "postUrl": "https://x.com/kepochnik/status/2120843546177774073",
-  "createdAt": "2026-11-12T11:37:59.000Z",
-  "durationMs": 21083,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120843546177774073/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120843546177774073/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120843546177774073"
- },
- {
   "id": "2120855435230187993",
   "title": "Motion effects created with AI",
   "title_zh": "使用AI创建的动态视觉效果",
@@ -3102,24 +2993,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120908609143873884"
  },
  {
-  "id": "2120912001186799646",
-  "title": "Automated crypto trading with AI agents",
-  "title_zh": "AI智能体自动化加密货币交易演示",
-  "category": "ui-demo",
-  "author": {
-   "handle": "alpha404ai",
-   "name": "alpha404"
-  },
-  "postUrl": "https://x.com/alpha404ai/status/2120912001186799646",
-  "createdAt": "2026-11-12T16:10:00.000Z",
-  "durationMs": 24000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120912001186799646/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120912001186799646/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120912001186799646"
- },
- {
   "id": "2120931505375428895",
   "title": "Launch film for Horizon Trade trading platform",
   "title_zh": "Horizon Trade交易平台发布短片",
@@ -3169,7 +3042,7 @@
   "durationMs": 21000,
   "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120947265007440052/video.mp4",
   "promptShared": false,
-  "featured": 6,
+  "featured": 7,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120947265007440052/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120947265007440052"
  },
@@ -5110,7 +4983,7 @@
   "durationMs": 97166,
   "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2122538394710687871/video.mp4",
   "promptShared": false,
-  "featured": null,
+  "featured": 4,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2122538394710687871/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2122538394710687871"
  },
@@ -6372,24 +6245,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2125656301388849519"
  },
  {
-  "id": "2125773595288977575",
-  "title": "AAA game demo generated from prompt",
-  "title_zh": "通过提示词生成的3A游戏演示",
-  "category": "game",
-  "author": {
-   "handle": "xikhar",
-   "name": "Shikhar"
-  },
-  "postUrl": "https://x.com/xikhar/status/2125773595288977575",
-  "createdAt": "2026-11-26T02:08:14.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2125773595288977575/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2125773595288977575/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2125773595288977575"
- },
- {
   "id": "2125840758334771201",
   "title": "Code-guided animation with Seedance visual pass",
   "title_zh": "代码引导结合Seedance渲染的动画",
@@ -6857,7 +6712,7 @@
   "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2126818230882763124/video.mp4",
   "promptShared": true,
   "promptText": "I asked fable 5.2 what would it mean if p=np?\n\nHere’s the video.",
-  "featured": 3,
+  "featured": 2,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2126818230882763124/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2126818230882763124"
  },
@@ -7025,6 +6880,25 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127152616337522722"
  },
  {
+  "id": "2127213299549032524",
+  "title": "Multi-tool animated video workflow demonstration",
+  "title_zh": "多AI工具协同动画制作工作流",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "Ror_Fly",
+   "name": "Rory Flynn"
+  },
+  "postUrl": "https://x.com/Ror_Fly/status/2127213299549032524",
+  "createdAt": "2026-11-30T01:29:06.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127213299549032524/video.mp4",
+  "promptShared": true,
+  "promptText": "It's weird to one-shot this stuff now. \n\nCrazy whats possible w. the right references.\n\n(Full prompt in thread 👇)\n\n> Figma: Scene build\n> Midjourney: Base Setting + Character imgs\n> FABLE 5.2: Storyboard + Animatics \n> Seedance 2.5: Video\n> Tesseract: SoundFX",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127213299549032524/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127213299549032524"
+ },
+ {
   "id": "2127223737233916312",
   "title": "Stick figure explainer video recreation comparison",
   "title_zh": "火柴人冷知识短视频复刻与原片对比",
@@ -7092,7 +6966,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127443467651747840/video.mp4",
   "promptShared": false,
-  "featured": 2,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127443467651747840/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127443467651747840"
  },
@@ -7131,6 +7005,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127489547328233732/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127489547328233732"
+ },
+ {
+  "id": "2127517883807023501",
+  "title": "Forest campsite 3D benchmark comparison",
+  "title_zh": "清晨森林营地3D场景生成对比",
+  "category": "comparison",
+  "author": {
+   "handle": "startvoyager",
+   "name": "Voyager"
+  },
+  "postUrl": "https://x.com/startvoyager/status/2127517883807023501",
+  "createdAt": "2026-11-30T21:39:25.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127517883807023501/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127517883807023501/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127517883807023501"
  },
  {
   "id": "2127522120012103868",
@@ -7224,6 +7116,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127601637816680619"
  },
  {
+  "id": "2127672669826957566",
+  "title": "Pixel metroidvania game trailer in WebGL2",
+  "title_zh": "WebGL2实时像素类银河恶魔城游戏预告",
+  "category": "game",
+  "author": {
+   "handle": "Kinnerokhn",
+   "name": "Kinnerokhn"
+  },
+  "postUrl": "https://x.com/Kinnerokhn/status/2127672669826957566",
+  "createdAt": "2026-12-01T07:54:29.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127672669826957566/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127672669826957566/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127672669826957566"
+ },
+ {
   "id": "2127692460398727294",
   "title": "Recreating a Blade Runner scene in Unreal Engine",
   "title_zh": "在虚幻引擎中重现银翼杀手经典街景",
@@ -7242,21 +7152,112 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127692460398727294"
  },
  {
-  "id": "2127813001210142866",
-  "title": "Trading Bot Execution on Polymarket",
-  "title_zh": "Polymarket交易机器人执行展示",
-  "category": "ui-demo",
+  "id": "2127797121273516363",
+  "title": "Infinite Trekking Animation Coded with Shaders",
+  "title_zh": "纯着色器代码生成的无限徒步动画",
+  "category": "3d-scene",
   "author": {
-   "handle": "Nekt_0",
-   "name": "Nekt0"
+   "handle": "DannyLimanseta",
+   "name": "Danny Limanseta"
   },
-  "postUrl": "https://x.com/Nekt_0/status/2127813001210142866",
-  "createdAt": "2026-12-01T17:12:06.000Z",
+  "postUrl": "https://x.com/DannyLimanseta/status/2127797121273516363",
+  "createdAt": "2026-12-01T16:09:00.000Z",
   "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127813001210142866/video.mp4",
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127797121273516363/video.mp4",
   "promptShared": false,
   "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127813001210142866/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127813001210142866"
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127797121273516363/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127797121273516363"
+ },
+ {
+  "id": "2127812013065691228",
+  "title": "Light reflections recreated in real time",
+  "title_zh": "水杯光影反射的实时重建",
+  "category": "3d-scene",
+  "author": {
+   "handle": "Aurelien_Gz",
+   "name": "Aurelien"
+  },
+  "postUrl": "https://x.com/Aurelien_Gz/status/2127812013065691228",
+  "createdAt": "2026-12-01T17:08:11.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127812013065691228/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127812013065691228/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127812013065691228"
+ },
+ {
+  "id": "2127820913802403896",
+  "title": "Scene generated as a single fragment shader",
+  "title_zh": "基于单一片元着色器生成的场景",
+  "category": "particles",
+  "author": {
+   "handle": "basakzsy",
+   "name": "basak"
+  },
+  "postUrl": "https://x.com/basakzsy/status/2127820913802403896",
+  "createdAt": "2026-12-01T17:43:33.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127820913802403896/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127820913802403896/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127820913802403896"
+ },
+ {
+  "id": "2127886539103609325",
+  "title": "How a pixel metroidvania game was made",
+  "title_zh": "像素类银河恶魔城游戏的制作过程",
+  "category": "explainer",
+  "author": {
+   "handle": "xikhar",
+   "name": "Shikhar"
+  },
+  "postUrl": "https://x.com/xikhar/status/2127886539103609325",
+  "createdAt": "2026-12-01T22:04:19.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127886539103609325/video.mp4",
+  "promptShared": true,
+  "promptText": "How It's Made: Pixel Metroidvania\n\nI break down my prompt, and the entire technical workflow for this game. \n\nI used Fable 5.2 and fal MCP. Full prompt linked below.\n\nThis entire video is made using AI too. Enjoy!",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127886539103609325/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127886539103609325"
+ },
+ {
+  "id": "2128179756159946882",
+  "title": "GTA 6 running via PS4 thin client streamer",
+  "title_zh": "通过PS4瘦客户端串流运行GTA 6",
+  "category": "game",
+  "author": {
+   "handle": "RayanSMX",
+   "name": "Rayan"
+  },
+  "postUrl": "https://x.com/RayanSMX/status/2128179756159946882",
+  "createdAt": "2026-12-02T17:29:28.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2128179756159946882/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2128179756159946882/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2128179756159946882"
+ },
+ {
+  "id": "2128192351713837564",
+  "title": "GTA 6 package running on PS4",
+  "title_zh": "PS4运行GTA 6测试包演示",
+  "category": "game",
+  "author": {
+   "handle": "RayanSMX",
+   "name": "Rayan"
+  },
+  "postUrl": "https://x.com/RayanSMX/status/2128192351713837564",
+  "createdAt": "2026-12-02T18:19:31.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128192351713837564/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128192351713837564/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2128192351713837564"
  }
 ]
