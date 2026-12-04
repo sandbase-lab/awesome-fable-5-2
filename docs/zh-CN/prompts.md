@@ -2,17 +2,17 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 61 条 Claude Fable 5.2 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Fable 5.2 一键 **复刻**。第一次写 Fable 5.2 提示词？先看 [提示词写法](prompt-guide.md)。
+共 58 条 Claude Fable 5.2 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Fable 5.2 一键 **复刻**。第一次写 Fable 5.2 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
 - [3D 场景](#3d-scene) (19)
 - [动效](#motion-graphics) (12)
-- [游戏](#game) (6)
+- [游戏](#game) (5)
 - [文字动效](#kinetic-type) (1)
-- [讲解](#explainer) (13)
+- [讲解](#explainer) (12)
 - [发布片](#launch-film) (1)
-- [测试对比](#comparison) (9)
+- [测试对比](#comparison) (8)
 
 <a id="3d-scene"></a>
 
@@ -516,27 +516,6 @@ Here are the actual telemetry stats from the run:
 Traditional AAA game studios are officially cooked
 ```
 
-### 纯代码生成的网页奇幻航海游戏
-
-[@flxrnc](https://x.com/flxrnc/status/2120494277528580110) · 0:45 · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2120494277528580110/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120494277528580110?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
-
-```text
-I just made a full fantasy game with Fable 5.2, and it runs in your browser...
-
-no studio, no game engine, no team, just one prompt and a few follow-ups:
-
-• 5 sleeping worlds that wake up as you sail through them
-• a gold marsh, a drowned court, a glowing cave and a red gorge
-• water that mirrors every world like glass
-• a full score made from code
-
-Fable 5.2 generated the whole world
-
-play it free + get every prompt below
-
-then read the article, it's how to design worlds like this with Fable 5.2 ↓
-```
-
 ### 用Three.js在浏览器制作的类黑魂游戏
 
 [@MengTo](https://x.com/MengTo/status/2121896633848017145) · 1:39 · [观看](https://www.sandbase.ai/lab/media/x/opus-5-5/2121896633848017145/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2121896633848017145?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
@@ -652,28 +631,6 @@ Full prompt and files below. one prompt.
 I asked Fable 5.2 to animate the history of computer graphics. 
 
 I can't wait to see what next year looks like.
-```
-
-### Vox 风格的加密货币黑客攻击纪录片
-
-[@naometzger](https://x.com/naometzger/status/2120269096574939254) · 0:50 · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2120269096574939254/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120269096574939254?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
-
-```text
-everyone's posting fable 5.2 videos.  
-
-nobody's explaining how they made them.
-
-i made this vox-style documentary on the $6.3B binance hack. fully in chat, no after effects
-
-my biggest learnings:
-
-1. make your ai study your references one large frame every quarter second, not skim them. this was a huge unlock.
-
-2. use a project manager chat. one chat turns your thoughts into a brief, then hands the whole job to a fresh fable chat. my random thoughts stopped turning into rebuilds and it saved me so much usage
-
-3. turn your notes into a numbered fix list. it changes only what's on the list and leaves everything else alone
-
-want the prompt i used? comment "heist" (it's free)
 ```
 
 ### Fable 5.2写真人像提示词技巧
@@ -1271,25 +1228,6 @@ Duration:
 
 Fable 5.2 (High) = 1h 27m
 Opus  5.5 (High) = 1h 2m
-```
-
-### 3D产品工作室生成效果对比
-
-[@choopyplug1](https://x.com/choopyplug1/status/2122435713597898755) · 0:22 · [观看](https://www.sandbase.ai/lab/media/x/fable-5-2/2122435713597898755/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2122435713597898755?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
-
-```text
-OPUS 5.5 JUST F*CKED FABLE 5.2
-
-same prompt. one run. zero fixes
-
-the task: a full 3D product studio in one HTML file
-
-Opus: more detailed 3D camera, half the time, ~$2.11
-Fable: hit the output limit, started over, ~$7.31
-
-the cheaper model won. change my mind
-
-steal the exact prompt in the reply ↓
 ```
 
 ### 四种模型生成的马在水中奔跑对比
