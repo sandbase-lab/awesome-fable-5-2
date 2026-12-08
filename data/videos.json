@@ -36,24 +36,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2119868968307695818"
  },
  {
-  "id": "2119870965106483384",
-  "title": "A voxel engine generated from a prompt",
-  "title_zh": "通过单次提示词构建的体素引擎演示",
-  "category": "3d-scene",
-  "author": {
-   "handle": "mattshumer_",
-   "name": "Matt Shumer"
-  },
-  "postUrl": "https://x.com/mattshumer_/status/2119870965106483384",
-  "createdAt": "2026-11-09T19:13:18.000Z",
-  "durationMs": 59066,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2119870965106483384/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2119870965106483384/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2119870965106483384"
- },
- {
   "id": "2119871207206158459",
   "title": "A Gears of War game clone",
   "title_zh": "使用模型生成的战争机器游戏复刻演示",
@@ -1414,24 +1396,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120041169719894165"
  },
  {
-  "id": "2120044656776061144",
-  "title": "Procedural 3D cursed sword scene in code",
-  "title_zh": "纯代码生成的3D诅咒之剑场景",
-  "category": "3d-scene",
-  "author": {
-   "handle": "pankajkumar_dev",
-   "name": "Pankaj Kumar"
-  },
-  "postUrl": "https://x.com/pankajkumar_dev/status/2120044656776061144",
-  "createdAt": "2026-11-10T06:43:29.000Z",
-  "durationMs": 36266,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120044656776061144/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120044656776061144/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120044656776061144"
- },
- {
   "id": "2120046536457654495",
   "title": "Functional voice assistance device designed by AI",
   "title_zh": "AI设计的全功能语音助理设备",
@@ -1594,24 +1558,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120095684737347726"
  },
  {
-  "id": "2120105823737397644",
-  "title": "Rubik's cube robot build comparison between Claude models",
-  "title_zh": "Claude模型在魔方机器人搭建任务中的对比",
-  "category": "comparison",
-  "author": {
-   "handle": "charliejhills",
-   "name": "Charlie Hills"
-  },
-  "postUrl": "https://x.com/charliejhills/status/2120105823737397644",
-  "createdAt": "2026-11-10T10:46:32.000Z",
-  "durationMs": 10709,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120105823737397644/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120105823737397644/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120105823737397644"
- },
- {
   "id": "2120109725740159390",
   "title": "Horror game generated in Unreal Engine",
   "title_zh": "在虚幻引擎中生成的恐怖游戏",
@@ -1667,24 +1613,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120112222227648957"
  },
  {
-  "id": "2120113578531234172",
-  "title": "3D animation generated in Blender via MCP",
-  "title_zh": "通过MCP在Blender中生成的3D动画",
-  "category": "3d-scene",
-  "author": {
-   "handle": "maxt3chno",
-   "name": "Max"
-  },
-  "postUrl": "https://x.com/maxt3chno/status/2120113578531234172",
-  "createdAt": "2026-11-10T11:17:21.000Z",
-  "durationMs": 15580,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120113578531234172/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120113578531234172/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120113578531234172"
- },
- {
   "id": "2120124748159996152",
   "title": "Recreating Zack D. Films 3D short style",
   "title_zh": "用提示词复刻Zack D. Films风格3D短片",
@@ -1722,25 +1650,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120132270249947466"
  },
  {
-  "id": "2120151349924938083",
-  "title": "Animated pelican on bicycle across five seasons",
-  "title_zh": "鹈鹕骑自行车穿越五季的SVG动画对比",
-  "category": "comparison",
-  "author": {
-   "handle": "marcthecreatorr",
-   "name": "Marcel"
-  },
-  "postUrl": "https://x.com/marcthecreatorr/status/2120151349924938083",
-  "createdAt": "2026-11-10T13:47:26.000Z",
-  "durationMs": 45000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120151349924938083/video.mp4",
-  "promptShared": true,
-  "promptText": "Fable 5.2 vs Gemini 4 Hydrogen (Pelican SVG Test)\n\nsame prompt: create an svg of a pelican riding a bicycle across five animated seasons.\n\n• Fable 5.2 (high, Claude Code): ~25 mins, ~$25\n• Gemini 4 Hydrogen (Arena): ~5 mins, cost unknown.\n\nHydrogen held up surprisingly well against Fable and could be 10x cheaper than Fable when it launches. \n\nFable 5.2 did a really impressive job overall but is the extra detailing worth the cost?",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120151349924938083/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120151349924938083"
- },
- {
   "id": "2120151937995649231",
   "title": "Motion design album built with Fable 5.2",
   "title_zh": "Fable 5.2制作的完整动效设计合集",
@@ -1775,24 +1684,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120154573356793883/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120154573356793883"
- },
- {
-  "id": "2120156952944619916",
-  "title": "Comparing Claude Fable 5.2 and Opus 5.5 builds",
-  "title_zh": "Claude Fable 5.2与Opus 5.5构建对比测试",
-  "category": "comparison",
-  "author": {
-   "handle": "charliejhills",
-   "name": "Charlie Hills"
-  },
-  "postUrl": "https://x.com/charliejhills/status/2120156952944619916",
-  "createdAt": "2026-11-10T14:09:42.000Z",
-  "durationMs": 42112,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120156952944619916/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120156952944619916/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120156952944619916"
  },
  {
   "id": "2120162023770054791",
@@ -2084,24 +1975,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120248525254742318"
  },
  {
-  "id": "2120248774861689199",
-  "title": "Four Elements benchmark running in Three.js",
-  "title_zh": "在 Three.js 中运行的四元素基准场景",
-  "category": "3d-scene",
-  "author": {
-   "handle": "orcdev",
-   "name": "OrcDev"
-  },
-  "postUrl": "https://x.com/orcdev/status/2120248774861689199",
-  "createdAt": "2026-11-10T20:14:34.000Z",
-  "durationMs": 29000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120248774861689199/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120248774861689199/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120248774861689199"
- },
- {
   "id": "2120253236309569696",
   "title": "Open world 3D game demo Age of Dragon",
   "title_zh": "基于三维代码构建的开放世界游戏演示",
@@ -2115,7 +1988,7 @@
   "durationMs": 116099,
   "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120253236309569696/video.mp4",
   "promptShared": false,
-  "featured": 6,
+  "featured": 7,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120253236309569696/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120253236309569696"
  },
@@ -2499,24 +2372,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120526727541645709/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120526727541645709"
- },
- {
-  "id": "2120548065044234504",
-  "title": "Superman flying through computer graphics history in JavaScript",
-  "title_zh": "纯JavaScript展现超人飞越计算机图形历史",
-  "category": "3d-scene",
-  "author": {
-   "handle": "chetaslua",
-   "name": "Chetaslua"
-  },
-  "postUrl": "https://x.com/chetaslua/status/2120548065044234504",
-  "createdAt": "2026-11-11T16:03:51.000Z",
-  "durationMs": 40000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120548065044234504/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120548065044234504/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120548065044234504"
  },
  {
   "id": "2120554414171963827",
@@ -3004,7 +2859,7 @@
   "durationMs": 21000,
   "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120947265007440052/video.mp4",
   "promptShared": false,
-  "featured": 7,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2120947265007440052/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120947265007440052"
  },
@@ -3062,24 +2917,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2121001440470577157/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2121001440470577157"
- },
- {
-  "id": "2121007633616253142",
-  "title": "Stress testing a booking app built with AI",
-  "title_zh": "利用AI压力测试预订应用系统",
-  "category": "ui-demo",
-  "author": {
-   "handle": "Argona0x",
-   "name": "Argona"
-  },
-  "postUrl": "https://x.com/Argona0x/status/2121007633616253142",
-  "createdAt": "2026-11-12T22:30:00.000Z",
-  "durationMs": 15000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2121007633616253142/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2121007633616253142/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2121007633616253142"
  },
  {
   "id": "2121009941930705224",
@@ -4260,24 +4097,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2122013352755126431"
  },
  {
-  "id": "2122039842292806135",
-  "title": "ETH Trading Desk Built with Multiple Models",
-  "title_zh": "多模型协同构建的ETH交易工作台",
-  "category": "ui-demo",
-  "author": {
-   "handle": "RetroChainer",
-   "name": "RetroChainer"
-  },
-  "postUrl": "https://x.com/RetroChainer/status/2122039842292806135",
-  "createdAt": "2026-11-15T18:51:38.000Z",
-  "durationMs": 15000,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2122039842292806135/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2122039842292806135/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2122039842292806135"
- },
- {
   "id": "2122063438222663798",
   "title": "Workflow to recreate videos with AI influencers",
   "title_zh": "复刻AI网红视频的工作流",
@@ -4639,24 +4458,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2122361634190696575/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2122361634190696575"
- },
- {
-  "id": "2122363445286728159",
-  "title": "An animated timeline of Apple computers",
-  "title_zh": "苹果电脑产品线的动画时间轴展示",
-  "category": "3d-scene",
-  "author": {
-   "handle": "elvar_official",
-   "name": "Elvar"
-  },
-  "postUrl": "https://x.com/elvar_official/status/2122363445286728159",
-  "createdAt": "2026-11-16T16:17:31.000Z",
-  "durationMs": 30400,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2122363445286728159/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2122363445286728159/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2122363445286728159"
  },
  {
   "id": "2122380646748442963",
@@ -5277,24 +5078,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2122866766590173419"
  },
  {
-  "id": "2122907969637761190",
-  "title": "Macro wildlife documentary of a bee collecting nectar",
-  "title_zh": "蜜蜂采蜜的微距野生动物纪录片",
-  "category": "explainer",
-  "author": {
-   "handle": "BubbleBrain",
-   "name": "BubbleBrain"
-  },
-  "postUrl": "https://x.com/BubbleBrain/status/2122907969637761190",
-  "createdAt": "2026-11-18T04:21:16.000Z",
-  "durationMs": 75250,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2122907969637761190/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2122907969637761190/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2122907969637761190"
- },
- {
   "id": "2122916879824306422",
   "title": "AI video generated with Fable and Seedance",
   "title_zh": "使用 Fable 与 Seedance 生成的视频",
@@ -5403,24 +5186,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2123396119745212693/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2123396119745212693"
- },
- {
-  "id": "2123477801181303194",
-  "title": "A short film generated entirely through code",
-  "title_zh": "完全通过代码生成的短片",
-  "category": "3d-scene",
-  "author": {
-   "handle": "BubbleBrain",
-   "name": "BubbleBrain"
-  },
-  "postUrl": "https://x.com/BubbleBrain/status/2123477801181303194",
-  "createdAt": "2026-11-19T18:05:34.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2123477801181303194/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2123477801181303194/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2123477801181303194"
  },
  {
   "id": "2123538258265075804",
@@ -5548,42 +5313,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2124827825756680525/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2124827825756680525"
- },
- {
-  "id": "2124867289266917718",
-  "title": "Painted animation with an AI-generated story",
-  "title_zh": "由 AI 生成故事的手绘风格动画",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "prasenx",
-   "name": "Prasenjit"
-  },
-  "postUrl": "https://x.com/prasenx/status/2124867289266917718",
-  "createdAt": "2026-11-23T14:06:54.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2124867289266917718/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2124867289266917718/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2124867289266917718"
- },
- {
-  "id": "2124895121414164540",
-  "title": "Progress on a fantasy game world with monsters",
-  "title_zh": "带有怪物与屏障的奇幻游戏世界开发进展",
-  "category": "game",
-  "author": {
-   "handle": "notjazii",
-   "name": "J A Z I I"
-  },
-  "postUrl": "https://x.com/notjazii/status/2124895121414164540",
-  "createdAt": "2026-11-23T15:57:30.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2124895121414164540/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2124895121414164540/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2124895121414164540"
  },
  {
   "id": "2124978516596822261",
@@ -6116,25 +5845,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2125840758334771201"
  },
  {
-  "id": "2125920505882419302",
-  "title": "Dark fantasy browser game in Three.js",
-  "title_zh": "基于Three.js的暗黑奇幻网页游戏",
-  "category": "game",
-  "author": {
-   "handle": "rewind02",
-   "name": "rewind"
-  },
-  "postUrl": "https://x.com/rewind02/status/2125920505882419302",
-  "createdAt": "2026-11-26T11:52:00.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2125920505882419302/video.mp4",
-  "promptShared": true,
-  "promptText": "dark fantasy action game got in the browser with fable 5.2 + opus 5.5 + three.js...\n\ngreymourn: a knight on castle walls, a dragon breathing fire etc.\n\nsetup around a short prompt. here's the workflow:\n\n- step 1: claude code: load 3 skills: action combat, self-scoring screenshots, and the dream loop\n- step 2: fable 5.2: a 17-word opener: \"recreate the castle level... make it playable. self-verify until perfect.\"\n- step 3: fable 5.2: split the work into opus 5.5 threads, one per area, each owning its own files\n- step 4: seedream: every asset alone on flat grey, characters in a strict a-pose with no weapon or cape\n- step 5: tripo: each picture into a textured glb. prop prompts start with \"only a rock\"\n- step 6: opus 5.5: skeleton, joints and every animation in code, since tripo models arrive as statues\n- step 7: opus 5.5: write 51 tests for combat (stamina, roll timing, parry windows) before touching the look\n- step 8: dream loop: screenshot the game, seedream repaints it with the same camera, and that becomes the target\n- step 9: opus 5.5: change the engine until a live screenshot matches the repaint\n- step 10: blind judges: a 4k before and after, shuffled as x and y. keep only wins or ties.\n- step 11: seedream: 6 ui concepts, then \"build it\", then transparent pngs for the icons\n- step 12: earshot skill + a sound library + ai music for the audio \n\nnever let an agent grade its own work. one thread scored its effects 8/10. a blind judge gave the same pictures a 3",
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2125920505882419302/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2125920505882419302"
- },
- {
   "id": "2125946621209030739",
   "title": "Animation of something the model loves",
   "title_zh": "模型喜爱之物的生成动画",
@@ -6169,24 +5879,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2125976724554789049/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2125976724554789049"
- },
- {
-  "id": "2125982976483975534",
-  "title": "Space dungeon crawler game in HTML",
-  "title_zh": "纯代码生成的太空地牢探险游戏",
-  "category": "game",
-  "author": {
-   "handle": "kevin_t_ngo",
-   "name": "Kevin Ngo"
-  },
-  "postUrl": "https://x.com/kevin_t_ngo/status/2125982976483975534",
-  "createdAt": "2026-11-26T16:00:15.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2125982976483975534/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2125982976483975534/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2125982976483975534"
  },
  {
   "id": "2126025589211730083",
@@ -6659,24 +6351,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127047450670383126/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127047450670383126"
- },
- {
-  "id": "2127073670430445753",
-  "title": "A side-by-side comparison of 3D airplane models",
-  "title_zh": "3D飞机建模效果分屏对比",
-  "category": "comparison",
-  "author": {
-   "handle": "andreysuperior",
-   "name": "Superior"
-  },
-  "postUrl": "https://x.com/andreysuperior/status/2127073670430445753",
-  "createdAt": "2026-11-29T16:14:16.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127073670430445753/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2127073670430445753/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2127073670430445753"
  },
  {
   "id": "2127090126396252223",
@@ -7186,6 +6860,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2128201644341121396"
  },
  {
+  "id": "2128258573444501628",
+  "title": "A browser horror game demo in Three.js",
+  "title_zh": "基于Three.js的网页恐怖游戏演示",
+  "category": "game",
+  "author": {
+   "handle": "maxt3chno",
+   "name": "Max"
+  },
+  "postUrl": "https://x.com/maxt3chno/status/2128258573444501628",
+  "createdAt": "2026-12-02T22:42:39.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2128258573444501628/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2128258573444501628/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2128258573444501628"
+ },
+ {
   "id": "2128353925380080013",
   "title": "A browser first-person shooter in Three.js",
   "title_zh": "基于Three.js的网页端第一人称射击游戏",
@@ -7256,5 +6948,313 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2128555326815273055/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2128555326815273055"
+ },
+ {
+  "id": "2128580865399697683",
+  "title": "Interactive anatomy site built with one prompt",
+  "title_zh": "单提示词生成的交互式人体解剖网站",
+  "category": "ui-demo",
+  "author": {
+   "handle": "RobinRigaudeau",
+   "name": "MD - Robin RIGAUDEAU"
+  },
+  "postUrl": "https://x.com/RobinRigaudeau/status/2128580865399697683",
+  "createdAt": "2026-12-03T20:03:20.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2128580865399697683/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2128580865399697683/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2128580865399697683"
+ },
+ {
+  "id": "2128708643575267689",
+  "title": "Short Film Made Entirely with Code",
+  "title_zh": "纯代码生成的电影短片实验",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "Jimosax",
+   "name": "James"
+  },
+  "postUrl": "https://x.com/Jimosax/status/2128708643575267689",
+  "createdAt": "2026-12-04T04:31:04.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2128708643575267689/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2128708643575267689/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2128708643575267689"
+ },
+ {
+  "id": "2128819075727884586",
+  "title": "Pelican riding a bike animation in Minimax M4",
+  "title_zh": "Minimax M4制作的骑自行车鹈鹕动画",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "notjazii",
+   "name": "J A Z I I"
+  },
+  "postUrl": "https://x.com/notjazii/status/2128819075727884586",
+  "createdAt": "2026-12-04T11:49:53.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128819075727884586/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128819075727884586/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2128819075727884586"
+ },
+ {
+  "id": "2128947483426648126",
+  "title": "Spherical Scroll Animation for Web Page",
+  "title_zh": "球形弯曲网页滚动动效",
+  "category": "ui-demo",
+  "author": {
+   "handle": "tobiadonadon_",
+   "name": "Tobi"
+  },
+  "postUrl": "https://x.com/tobiadonadon_/status/2128947483426648126",
+  "createdAt": "2026-12-04T20:20:08.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2128947483426648126/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2128947483426648126/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2128947483426648126"
+ },
+ {
+  "id": "2128960467322253804",
+  "title": "Side by side 3D character generation workflows",
+  "title_zh": "3D角色生成工作流对比",
+  "category": "comparison",
+  "author": {
+   "handle": "0xKense1",
+   "name": "Kensei"
+  },
+  "postUrl": "https://x.com/0xKense1/status/2128960467322253804",
+  "createdAt": "2026-12-04T21:11:44.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2128960467322253804/video.mp4",
+  "promptShared": true,
+  "promptText": "can't f*cking believe what fable 5.2 made \n\ni wanted my bandage warden as a real 3d character and i can't model, so claude made him 2 ways\n\nsetup with prompts: \n\nway 1, on the left (tripo + claude opus 5.5):\n1. make 3 views of your character: front, side, back\n2. give them to tripo. mine came back as a model in about 3 minutes for 70 credits (i used a more muscular version of his sheet here)\n3. ask opus 5.5 to join the loose pieces into one body\n4. have it fix the hands. mine had an extra finger\n5. then a skeleton, so he can move\n6. last, it builds the cape with code. at the end he lifts off and the cape moves with him\n\nway 2, on the right (claude fable 5.2, only code):\n1. give fable 5.2 a 3-view sheet too, plus the real height of the character\n2. it builds the body from simple shapes in blender with python\n3. then it wraps him strip by strip. mine has 53 bandage strips\n4. the hood and cape drop with a real cloth sim\n5. it lays his outline over your sheet from 3 sides and fixes him until it fits\n6. the whole thing is 1,902 lines, and he rebuilds from zero in about 4 minutes\n\nfull prompt is in the first comment, step by step tutorial is in the article below",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2128960467322253804/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2128960467322253804"
+ },
+ {
+  "id": "2129155502840099315",
+  "title": "Anime generated with pure code and GLSL shaders",
+  "title_zh": "纯代码与GLSL着色器生成的动漫片段",
+  "category": "particles",
+  "author": {
+   "handle": "chetaslua",
+   "name": "Chetaslua"
+  },
+  "postUrl": "https://x.com/chetaslua/status/2129155502840099315",
+  "createdAt": "2026-12-05T10:06:44.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2129155502840099315/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2129155502840099315/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2129155502840099315"
+ },
+ {
+  "id": "2129263241323008025",
+  "title": "Comparing Game Generation Across Claude and Fable Models",
+  "title_zh": "对比多个模型生成游戏的效果",
+  "category": "comparison",
+  "author": {
+   "handle": "PlayAstrocade",
+   "name": "Astrocade"
+  },
+  "postUrl": "https://x.com/PlayAstrocade/status/2129263241323008025",
+  "createdAt": "2026-12-05T17:14:51.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2129263241323008025/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2129263241323008025/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2129263241323008025"
+ },
+ {
+  "id": "2129273503337877746",
+  "title": "Code-driven 3D animation workflow blueprint",
+  "title_zh": "代码驱动的3D动画开发工作流蓝图",
+  "category": "3d-scene",
+  "author": {
+   "handle": "renproton",
+   "name": "renproton"
+  },
+  "postUrl": "https://x.com/renproton/status/2129273503337877746",
+  "createdAt": "2026-12-05T17:55:37.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2129273503337877746/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2129273503337877746/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2129273503337877746"
+ },
+ {
+  "id": "2129294920133509153",
+  "title": "AI Trading System with TradingView and Claude",
+  "title_zh": "结合TradingView与Claude的AI交易系统",
+  "category": "data-viz",
+  "author": {
+   "handle": "foodloss_otoko",
+   "name": "べーた"
+  },
+  "postUrl": "https://x.com/foodloss_otoko/status/2129294920133509153",
+  "createdAt": "2026-12-05T19:20:44.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2129294920133509153/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2129294920133509153/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2129294920133509153"
+ },
+ {
+  "id": "2129567873869689250",
+  "title": "MiniMax M4 Versus Fable 5.2 Video Comparison",
+  "title_zh": "MiniMax M4对比Fable 5.2视频生成",
+  "category": "comparison",
+  "author": {
+   "handle": "vib3coded",
+   "name": "Vib3Coded"
+  },
+  "postUrl": "https://x.com/vib3coded/status/2129567873869689250",
+  "createdAt": "2026-12-06T13:25:21.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129567873869689250/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129567873869689250/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2129567873869689250"
+ },
+ {
+  "id": "2129633847147155765",
+  "title": "Papercraft Kurukshetra war popup animation in Three.js",
+  "title_zh": "Three.js呈现的折纸风俱卢之战立体动画",
+  "category": "3d-scene",
+  "author": {
+   "handle": "bhushanpawar_ai",
+   "name": "Bhushan Pawar | AI Filmmaker"
+  },
+  "postUrl": "https://x.com/bhushanpawar_ai/status/2129633847147155765",
+  "createdAt": "2026-12-06T17:47:30.000Z",
+  "durationMs": 60000,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2129633847147155765/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2129633847147155765/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2129633847147155765"
+ },
+ {
+  "id": "2129932344589263117",
+  "title": "Three.js Driving Game Built by Astra",
+  "title_zh": "Astra使用Three.js构建的驾驶游戏",
+  "category": "game",
+  "author": {
+   "handle": "argofowl",
+   "name": "🥔🥔🥔"
+  },
+  "postUrl": "https://x.com/argofowl/status/2129932344589263117",
+  "createdAt": "2026-12-07T13:33:37.000Z",
+  "durationMs": 42416,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2129932344589263117/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2129932344589263117/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2129932344589263117"
+ },
+ {
+  "id": "2129971500069376493",
+  "title": "Pacific Rim inspired 3D fight scene in Blender",
+  "title_zh": "受环太平洋启发的Blender 3D战斗场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "mattshumer_",
+   "name": "Matt Shumer"
+  },
+  "postUrl": "https://x.com/mattshumer_/status/2129971500069376493",
+  "createdAt": "2026-12-07T16:09:13.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2129971500069376493/video.mp4",
+  "promptShared": false,
+  "featured": 6,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2129971500069376493/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2129971500069376493"
+ },
+ {
+  "id": "2130000845865697423",
+  "title": "Technical breakdown of an anime shooter game",
+  "title_zh": "动漫射击游戏开发技术拆解",
+  "category": "explainer",
+  "author": {
+   "handle": "kevin_t_ngo",
+   "name": "Kevin Ngo"
+  },
+  "postUrl": "https://x.com/kevin_t_ngo/status/2130000845865697423",
+  "createdAt": "2026-12-07T18:05:49.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2130000845865697423/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2130000845865697423/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2130000845865697423"
+ },
+ {
+  "id": "2130087220065579178",
+  "title": "One shot music video generated with HappyWan",
+  "title_zh": "使用HappyWan一次性生成的音乐MV",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "adilinthewild",
+   "name": "Adil Alimzhanov"
+  },
+  "postUrl": "https://x.com/adilinthewild/status/2130087220065579178",
+  "createdAt": "2026-12-07T23:49:03.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130087220065579178/video.mp4",
+  "promptShared": true,
+  "promptText": "Claude Fable 5.2 + Higgsfield HappyWan is an INSANE duo\n\nI just one shotted this music video starring @alexmashrabov\n\nPrompt: “Connect Higgsfield MCP. Summarize all you info about Alex Mashrabov in 2026, then make a music video with HappyWan”",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130087220065579178/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2130087220065579178"
+ },
+ {
+  "id": "2130275668084797788",
+  "title": "GTA 6 style scenery in Blender and Unreal Engine",
+  "title_zh": "Blender与虚幻引擎打造GTA 6风格场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "rewind02",
+   "name": "rewind"
+  },
+  "postUrl": "https://x.com/rewind02/status/2130275668084797788",
+  "createdAt": "2026-12-08T12:17:52.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/fable-5-2/2130275668084797788/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/fable-5-2/2130275668084797788/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2130275668084797788"
+ },
+ {
+  "id": "2130321617901551863",
+  "title": "Cinematic Scene Generated with Claude and Higgsfield",
+  "title_zh": "使用Claude与Higgsfield生成的电影感场景",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "nrqa__",
+   "name": "Nelly;"
+  },
+  "postUrl": "https://x.com/nrqa__/status/2130321617901551863",
+  "createdAt": "2026-12-08T15:20:27.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/happywan/2130321617901551863/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/happywan/2130321617901551863/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/fable-5-2/2130321617901551863"
  }
 ]

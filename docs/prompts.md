@@ -7,8 +7,8 @@ English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../R
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
 - [3D scenes](#3d-scene) (19)
-- [Motion graphics](#motion-graphics) (12)
-- [Games](#game) (5)
+- [Motion graphics](#motion-graphics) (13)
+- [Games](#game) (4)
 - [Kinetic type](#kinetic-type) (1)
 - [Explainers](#explainer) (12)
 - [Launch films](#launch-film) (1)
@@ -464,6 +464,18 @@ Crazy whats possible w. the right references.
 > Tesseract: SoundFX
 ```
 
+### One shot music video generated with HappyWan
+
+[@adilinthewild](https://x.com/adilinthewild/status/2130087220065579178) · [Watch](https://www.sandbase.ai/lab/media/x/happywan/2130087220065579178/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2130087220065579178?utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
+
+```text
+Claude Fable 5.2 + Higgsfield HappyWan is an INSANE duo
+
+I just one shotted this music video starring @alexmashrabov
+
+Prompt: “Connect Higgsfield MCP. Summarize all you info about Alex Mashrabov in 2026, then make a music video with HappyWan”
+```
+
 <a id="game"></a>
 
 ## Games
@@ -553,33 +565,6 @@ Anthropic made Fable paid today. so instead of quitting it, I made it my advisor
 be honest: is the top one worth $3.83 more?
 
 full prompt in the reply + 15 more ways to cut your Claude bill in the article below ↓
-```
-
-### Dark fantasy browser game in Three.js
-
-[@rewind02](https://x.com/rewind02/status/2125920505882419302) · [Watch](https://www.sandbase.ai/lab/media/x/fable-5-2/2125920505882419302/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2125920505882419302?utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
-
-```text
-dark fantasy action game got in the browser with fable 5.2 + opus 5.5 + three.js...
-
-greymourn: a knight on castle walls, a dragon breathing fire etc.
-
-setup around a short prompt. here's the workflow:
-
-- step 1: claude code: load 3 skills: action combat, self-scoring screenshots, and the dream loop
-- step 2: fable 5.2: a 17-word opener: "recreate the castle level... make it playable. self-verify until perfect."
-- step 3: fable 5.2: split the work into opus 5.5 threads, one per area, each owning its own files
-- step 4: seedream: every asset alone on flat grey, characters in a strict a-pose with no weapon or cape
-- step 5: tripo: each picture into a textured glb. prop prompts start with "only a rock"
-- step 6: opus 5.5: skeleton, joints and every animation in code, since tripo models arrive as statues
-- step 7: opus 5.5: write 51 tests for combat (stamina, roll timing, parry windows) before touching the look
-- step 8: dream loop: screenshot the game, seedream repaints it with the same camera, and that becomes the target
-- step 9: opus 5.5: change the engine until a live screenshot matches the repaint
-- step 10: blind judges: a 4k before and after, shuffled as x and y. keep only wins or ties.
-- step 11: seedream: 6 ui concepts, then "build it", then transparent pngs for the icons
-- step 12: earshot skill + a sound library + ai music for the audio 
-
-never let an agent grade its own work. one thread scored its effects 8/10. a blind judge gave the same pictures a 3
 ```
 
 <a id="kinetic-type"></a>
@@ -1175,23 +1160,6 @@ Save every stage to disk so a crash never costs more than one stage.
 - script.json: the lines and th…
 ```
 
-### Animated pelican on bicycle across five seasons
-
-[@marcthecreatorr](https://x.com/marcthecreatorr/status/2120151349924938083) · 0:45 · [Watch](https://www.sandbase.ai/lab/media/x/fable-5-2/2120151349924938083/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120151349924938083?utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
-
-```text
-Fable 5.2 vs Gemini 4 Hydrogen (Pelican SVG Test)
-
-same prompt: create an svg of a pelican riding a bicycle across five animated seasons.
-
-• Fable 5.2 (high, Claude Code): ~25 mins, ~$25
-• Gemini 4 Hydrogen (Arena): ~5 mins, cost unknown.
-
-Hydrogen held up surprisingly well against Fable and could be 10x cheaper than Fable when it launches. 
-
-Fable 5.2 did a really impressive job overall but is the extra detailing worth the cost?
-```
-
 ### Side-by-side comparison of AI-generated cobras
 
 [@kinderlayer](https://x.com/kinderlayer/status/2120890033833922611) · 0:30 · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-argon/2120890033833922611/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2120890033833922611?utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
@@ -1287,4 +1255,34 @@ For coding and debugging, GPT-6.2 Astra is going to be a game changer.
 For UI design and visuals, Fable 5.2 is still far ahead.
 
 Cheap and fast, or the best quality? 👀
+```
+
+### Side by side 3D character generation workflows
+
+[@0xKense1](https://x.com/0xKense1/status/2128960467322253804) · [Watch](https://www.sandbase.ai/lab/media/x/fable-5-2/2128960467322253804/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/fable-5-2/2128960467322253804?utm_source=github&utm_medium=docs&utm_campaign=awesome-fable-5-2&utm_content=prompt-index)
+
+```text
+can't f*cking believe what fable 5.2 made 
+
+i wanted my bandage warden as a real 3d character and i can't model, so claude made him 2 ways
+
+setup with prompts: 
+
+way 1, on the left (tripo + claude opus 5.5):
+1. make 3 views of your character: front, side, back
+2. give them to tripo. mine came back as a model in about 3 minutes for 70 credits (i used a more muscular version of his sheet here)
+3. ask opus 5.5 to join the loose pieces into one body
+4. have it fix the hands. mine had an extra finger
+5. then a skeleton, so he can move
+6. last, it builds the cape with code. at the end he lifts off and the cape moves with him
+
+way 2, on the right (claude fable 5.2, only code):
+1. give fable 5.2 a 3-view sheet too, plus the real height of the character
+2. it builds the body from simple shapes in blender with python
+3. then it wraps him strip by strip. mine has 53 bandage strips
+4. the hood and cape drop with a real cloth sim
+5. it lays his outline over your sheet from 3 sides and fixes him until it fits
+6. the whole thing is 1,902 lines, and he rebuilds from zero in about 4 minutes
+
+full prompt is in the first comment, step by step tutorial is in the article below
 ```
